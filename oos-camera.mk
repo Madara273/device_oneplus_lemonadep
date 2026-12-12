@@ -26,6 +26,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.com.google.lens.oem_image_package=com.oneplus.gallery \
     ro.oplus.audio.effect.type=dolby
 
+PRODUCT_SYSTEM_PROPERTIES += ro.camera.oplus_compat=true
+
 $(call soong_config_set,camera,package_name,com.oplus.packageName)
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
 
