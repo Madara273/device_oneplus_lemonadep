@@ -74,6 +74,19 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# USB Wi-Fi firmware
+# Use the shared linux-firmware modules for RT2800USB and RTL8822C.
+PRODUCT_PACKAGES += \
+    lemonadep_wifi_firmware_ath9k_htc \
+    lemonadep_wifi_firmware_ath9k_htc_legacy \
+    lemonadep_wifi_firmware_mt76x0 \
+    lemonadep_wifi_firmware_ralink \
+    lemonadep_wifi_firmware_ralink_mediatek \
+    lemonadep_wifi_firmware_rtlwifi \
+    lemonadep_wifi_firmware_rtw88 \
+    linux_firmware_rt2800usb \
+    linux_firmware_rtw88-rtw8822c
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/oneplus/sm8350-common/common.mk)
 

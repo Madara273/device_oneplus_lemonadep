@@ -1,0 +1,119 @@
+// SPDX-License-Identifier: Apache-2.0
+
+// Blobs from Nethunter-Wireless-Firmware v2.0.6-r2, verified against
+// linux-firmware 20250917. Vendor licenses are recorded below.
+
+license_kind {
+    name: "lemonadep_redistributable_firmware",
+    conditions: ["notice"],
+}
+
+license {
+    name: "lemonadep_ath9k_htc_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.open-ath9k-htc-firmware"],
+}
+
+license {
+    name: "lemonadep_atheros_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.atheros_firmware"],
+}
+
+license {
+    name: "lemonadep_mediatek_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.mediatek"],
+}
+
+license {
+    name: "lemonadep_ralink_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.ralink-firmware.txt"],
+}
+
+license {
+    name: "lemonadep_ralink_mediatek_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.ralink_a_mediatek_company_firmware"],
+}
+
+license {
+    name: "lemonadep_realtek_firmware_license",
+    license_kinds: ["lemonadep_redistributable_firmware"],
+    license_text: ["licenses/LICENCE.rtlwifi_firmware.txt"],
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_ath9k_htc",
+    licenses: ["lemonadep_ath9k_htc_firmware_license"],
+    soc_specific: true,
+    srcs: ["ath9k_htc/*.fw"],
+    relative_install_path: "ath9k_htc",
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_ath9k_htc_legacy",
+    licenses: ["lemonadep_atheros_firmware_license"],
+    soc_specific: true,
+    srcs: [
+        "ar7010.fw",
+        "ar7010_1_1.fw",
+        "ar9271.fw",
+        "htc_9271.fw",
+    ],
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_mt76x0",
+    licenses: ["lemonadep_mediatek_firmware_license"],
+    soc_specific: true,
+    src: "mediatek/mt7610u.bin",
+    filename_from_src: true,
+    relative_install_path: "mediatek",
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_ralink",
+    licenses: ["lemonadep_ralink_firmware_license"],
+    soc_specific: true,
+    src: "rt73.bin",
+    filename_from_src: true,
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_ralink_mediatek",
+    licenses: ["lemonadep_ralink_mediatek_firmware_license"],
+    soc_specific: true,
+    // The 5.4 mt7601u and mt76x2 USB drivers request these names at the firmware root.
+    srcs: [
+        "mediatek/mt7601u.bin",
+        "mediatek/mt7662.bin",
+        "mediatek/mt7662_rom_patch.bin",
+    ],
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_rtlwifi",
+    licenses: ["lemonadep_realtek_firmware_license"],
+    soc_specific: true,
+    srcs: ["rtlwifi/*.bin"],
+    relative_install_path: "rtlwifi",
+}
+
+prebuilt_firmware {
+    name: "lemonadep_wifi_firmware_rtw88",
+    licenses: ["lemonadep_realtek_firmware_license"],
+    soc_specific: true,
+    // The shared linux_firmware_rtw88-rtw8822c module installs both RTL8822C blobs.
+    srcs: [
+        "rtw88/rtw8703b_fw.bin",
+        "rtw88/rtw8703b_wow_fw.bin",
+        "rtw88/rtw8723d_fw.bin",
+        "rtw88/rtw8812a_fw.bin",
+        "rtw88/rtw8814a_fw.bin",
+        "rtw88/rtw8821a_fw.bin",
+        "rtw88/rtw8821c_fw.bin",
+    ],
+    relative_install_path: "rtw88",
+}
