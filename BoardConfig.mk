@@ -15,6 +15,13 @@ TARGET_SCREEN_DENSITY := 420
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
+# OOS Camera and Gallery
+ifneq ($(wildcard vendor/oplus/camera/sepolicy/SEPolicy.mk),)
+ifneq ($(wildcard vendor/oplus/camera-blobs/camera-blobs-vendor.mk),)
+include vendor/oplus/camera/sepolicy/SEPolicy.mk
+endif
+endif
+
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 

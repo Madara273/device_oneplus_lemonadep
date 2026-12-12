@@ -36,6 +36,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946292801050754.xml
 
+# OOS Camera and Gallery
+ifneq ($(wildcard vendor/oplus/camera/opluscamera.mk),)
+ifneq ($(wildcard vendor/oplus/camera-blobs/camera-blobs-vendor.mk),)
+$(call inherit-product, device/oneplus/lemonadep/oos-camera.mk)
+endif
+endif
+
 # Lineage Health
 $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/oplus_chg/battery/chg_enable)
 
