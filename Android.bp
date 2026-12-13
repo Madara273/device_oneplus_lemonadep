@@ -1,2 +1,16 @@
 soong_namespace {
 }
+
+prebuilt_etc {
+    name: "lemonadep_oplus_camera_provider_init",
+    src: "init/init.oplus.camera-provider.rc",
+    filename_from_src: true,
+    relative_install_path: "init",
+    device_specific: true,
+    // The OOS camera and gallery replace the inherited Lineage apps.
+    overrides: [
+        "Aperture",
+        "Gallery2",
+        "Glimpse",
+    ],
+}

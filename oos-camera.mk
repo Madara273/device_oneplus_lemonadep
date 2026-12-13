@@ -8,6 +8,7 @@ PRODUCT_PACKAGES := $(filter-out FileEncryption,$(PRODUCT_PACKAGES))
 PRODUCT_PACKAGES += \
     android.hardware.graphics.common-V3-ndk.vendor \
     init.oplus.camera.rc \
+    lemonadep_oplus_camera_provider_init \
     liboplus-uah-client \
     OplusPermissions
 
@@ -15,7 +16,6 @@ PRODUCT_DEXPREOPT_SPEED_APPS += OplusCamera
 PRODUCT_BOOT_JARS += oplus-support-wrapper
 
 PRODUCT_COPY_FILES += \
-    device/oneplus/lemonadep/init/init.oplus.camera-provider.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oplus.camera-provider.rc \
     $(OPLUS_CAMERA_PATH)/configs/permissions/oplus_google_lens_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/oplus_google_lens_config.xml \
     $(OPLUS_CAMERA_PATH)/configs/permissions/privapp-permissions-oplus.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-oplus.xml \
     $(OPLUS_CAMERA_PATH)/configs/sysconfig/hiddenapi-package-oplus-whitelist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/hiddenapi-package-oplus-whitelist.xml
