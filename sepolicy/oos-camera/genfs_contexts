@@ -1,0 +1,1 @@
+genfscon proc /OIS u:object_r:vendor_proc_camera:s0

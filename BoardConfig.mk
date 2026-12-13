@@ -19,6 +19,7 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 ifneq ($(wildcard vendor/oplus/camera/sepolicy/SEPolicy.mk),)
 ifneq ($(wildcard vendor/oplus/camera-blobs/camera-blobs-vendor.mk),)
 include vendor/oplus/camera/sepolicy/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/oos-camera
 endif
 endif
 
