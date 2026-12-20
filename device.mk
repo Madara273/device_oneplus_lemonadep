@@ -47,6 +47,8 @@ endif
 endif
 
 # MatrixxDiagnostic kernel controls
+PRODUCT_PACKAGES += matrixx-wifi-monitor
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init/init.matrixx.tuning.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.matrixx.tuning.rc \
     $(LOCAL_PATH)/init/init.matrixx.tuning-labels.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.matrixx.tuning-labels.rc

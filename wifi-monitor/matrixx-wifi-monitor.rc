@@ -1,0 +1,12 @@
+on post-fs-data
+    mkdir /data/vendor/matrixx-wifi-monitor 0700 root root
+
+service matrixx-wifi-monitor /vendor/bin/matrixx-wifi-monitor
+    class late_start
+    user root
+    group wifi
+    capabilities NET_ADMIN NET_RAW
+    disabled
+
+on property:sys.boot_completed=1
+    start matrixx-wifi-monitor

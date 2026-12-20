@@ -1,5 +1,12 @@
 # SPDX-License-Identifier: Apache-2.0
 
+# Bridge the app's system property to the confined vendor service through init.
+on property:sys.matrixx.monitor.request=*
+    setprop vendor.matrixx.monitor.request ${sys.matrixx.monitor.request}
+
+on property:sys.matrixx.monitor.heartbeat=*
+    setprop vendor.matrixx.monitor.heartbeat ${sys.matrixx.monitor.heartbeat}
+
 on post-fs
     restorecon /sys/class/leds/vibrator/level /sys/class/leds/vibrator/level_fine
     chown system system /sys/class/leds/vibrator/level

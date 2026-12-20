@@ -1,2 +1,5 @@
 /sys/devices/.*?/block/(sd[a-h]|mmcblk0)/queue/scheduler  u:object_r:vendor_sysfs_matrixx_scheduler:s0
 /sys/devices/platform/(soc|soc@0)/88c000\.i2c/i2c-[0-9]+/[0-9]+-005a/leds/vibrator/level(_fine)?  u:object_r:sysfs_vibrator:s0
+/vendor/bin/matrixx-wifi-monitor  u:object_r:vendor_matrixx_wifi_monitor_exec:s0
+/vendor/bin/airodump-ng  u:object_r:vendor_matrixx_airodump_exec:s0
+/data/vendor/matrixx-wifi-monitor(/.*)?  u:object_r:vendor_matrixx_wifi_monitor_data_file:s0

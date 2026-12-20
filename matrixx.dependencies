@@ -8,6 +8,12 @@
     "target_path": "vendor/oneplus/lemonadep"
   },
   {
+    "repository": "external_aircrack-ng",
+    "target_path": "external/aircrack-ng",
+    "remote": "matrixx",
+    "revision": "16.2"
+  },
+  {
     "repository": "open_oplus_camera",
     "target_path": "vendor/oplus/camera",
     "remote": "matrixx-devices",

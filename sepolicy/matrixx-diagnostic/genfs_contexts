@@ -1,3 +1,5 @@
 genfscon proc /sys/net/ipv4/tcp_available_congestion_control u:object_r:vendor_proc_matrixx_tcp:s0
 genfscon proc /sys/net/ipv4/tcp_congestion_control u:object_r:vendor_proc_matrixx_tcp:s0
 genfscon sysfs /devices/platform/soc@0/3d00000.gpu/devfreq u:object_r:vendor_sysfs_matrixx_gpu_devfreq:s0
+genfscon sysfs /module/wlan/parameters/con_mode u:object_r:vendor_sysfs_matrixx_wifi_mode:s0
+genfscon sysfs /module/hdd/parameters/con_mode u:object_r:vendor_sysfs_matrixx_wifi_mode:s0

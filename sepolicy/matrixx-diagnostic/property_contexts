@@ -1,0 +1,4 @@
+vendor.matrixx.monitor.request u:object_r:vendor_matrixx_wifi_monitor_request_prop:s0 exact string
+vendor.matrixx.monitor.heartbeat u:object_r:vendor_matrixx_wifi_monitor_request_prop:s0 exact string
+vendor.matrixx.monitor.state u:object_r:vendor_matrixx_wifi_monitor_state_prop:s0 exact enum unsupported off starting active stopping error
+vendor.matrixx.monitor. u:object_r:vendor_matrixx_wifi_monitor_state_prop:s0 prefix string
