@@ -1,0 +1,12 @@
+# Kernel tuning is applied by init to fixed nodes. The app can only read TCP state.
+allow system_app proc_net:dir search;
+allow system_app vendor_proc_matrixx_tcp:file r_file_perms;
+
+# Diagnostic counters. Do not grant writes to procfs or sysfs.
+allow system_app { proc_loadavg proc_diskstats proc_pressure_io proc_pressure_cpu proc_pressure_mem }:file r_file_perms;
+allow system_app sysfs_thermal:dir r_dir_perms;
+allow system_app sysfs_thermal:{ file lnk_file } r_file_perms;
+allow system_app { vendor_sysfs_kgsl vendor_sysfs_kgsl_gpuclk vendor_sysfs_kgsl_gpubusy }:dir search;
+allow system_app { vendor_sysfs_kgsl vendor_sysfs_kgsl_gpuclk vendor_sysfs_kgsl_gpubusy }:file r_file_perms;
+allow system_app vendor_sysfs_matrixx_scheduler:file r_file_perms;
+r_dir_file(system_app, vendor_sysfs_matrixx_gpu_devfreq)

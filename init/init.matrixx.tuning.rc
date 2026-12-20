@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: Apache-2.0
+
+on property:persist.sys.matrixx.tuning.sda=* && property:sys.boot_completed=1
+    write /sys/block/sda/queue/scheduler ${persist.sys.matrixx.tuning.sda}
+
+on property:persist.sys.matrixx.tuning.sdb=* && property:sys.boot_completed=1
+    write /sys/block/sdb/queue/scheduler ${persist.sys.matrixx.tuning.sdb}
+
+on property:persist.sys.matrixx.tuning.sdc=* && property:sys.boot_completed=1
+    write /sys/block/sdc/queue/scheduler ${persist.sys.matrixx.tuning.sdc}
+
+on property:persist.sys.matrixx.tuning.sdd=* && property:sys.boot_completed=1
+    write /sys/block/sdd/queue/scheduler ${persist.sys.matrixx.tuning.sdd}
+
+on property:persist.sys.matrixx.tuning.sde=* && property:sys.boot_completed=1
+    write /sys/block/sde/queue/scheduler ${persist.sys.matrixx.tuning.sde}
+
+on property:persist.sys.matrixx.tuning.sdf=* && property:sys.boot_completed=1
+    write /sys/block/sdf/queue/scheduler ${persist.sys.matrixx.tuning.sdf}
+
+on property:persist.sys.matrixx.tuning.sdg=* && property:sys.boot_completed=1
+    write /sys/block/sdg/queue/scheduler ${persist.sys.matrixx.tuning.sdg}
+
+on property:persist.sys.matrixx.tuning.sdh=* && property:sys.boot_completed=1
+    write /sys/block/sdh/queue/scheduler ${persist.sys.matrixx.tuning.sdh}
+
+on property:persist.sys.matrixx.tuning.mmcblk0=* && property:sys.boot_completed=1
+    write /sys/block/mmcblk0/queue/scheduler ${persist.sys.matrixx.tuning.mmcblk0}

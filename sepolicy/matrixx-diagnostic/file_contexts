@@ -1,0 +1,2 @@
+/sys/devices/.*?/block/(sd[a-h]|mmcblk0)/queue/scheduler  u:object_r:vendor_sysfs_matrixx_scheduler:s0
+/sys/devices/platform/(soc|soc@0)/88c000\.i2c/i2c-[0-9]+/[0-9]+-005a/leds/vibrator/level(_fine)?  u:object_r:sysfs_vibrator:s0

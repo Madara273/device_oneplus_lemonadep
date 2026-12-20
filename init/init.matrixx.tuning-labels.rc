@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+
+on post-fs
+    restorecon /sys/class/leds/vibrator/level /sys/class/leds/vibrator/level_fine
+    chown system system /sys/class/leds/vibrator/level
+    chown system system /sys/class/leds/vibrator/level_fine
+
+on property:persist.sys.matrixx.tuning.tcp=* && property:sys.boot_completed=1
+    write /proc/sys/net/ipv4/tcp_congestion_control ${persist.sys.matrixx.tuning.tcp}
+
+on property:sys.boot_completed=1
+    setprop sys.matrixx.tuning.tcp_ready true
+    restorecon /sys/block/sda/queue/scheduler
+    restorecon /sys/block/sdb/queue/scheduler
+    restorecon /sys/block/sdc/queue/scheduler
+    restorecon /sys/block/sdd/queue/scheduler
+    restorecon /sys/block/sde/queue/scheduler
+    restorecon /sys/block/sdf/queue/scheduler
+    restorecon /sys/block/sdg/queue/scheduler
+    restorecon /sys/block/sdh/queue/scheduler
+    restorecon /sys/block/mmcblk0/queue/scheduler

@@ -1,0 +1,2 @@
+persist.sys.matrixx.tuning. u:object_r:matrixx_tuning_prop:s0 prefix string
+sys.matrixx.tuning.tcp_ready u:object_r:matrixx_tuning_status_prop:s0 exact bool

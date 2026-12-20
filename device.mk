@@ -46,6 +46,11 @@ $(call inherit-product, device/oneplus/lemonadep/oos-camera.mk)
 endif
 endif
 
+# MatrixxDiagnostic kernel controls
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init/init.matrixx.tuning.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.matrixx.tuning.rc \
+    $(LOCAL_PATH)/init/init.matrixx.tuning-labels.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.matrixx.tuning-labels.rc
+
 # Lineage Health
 $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/oplus_chg/battery/chg_enable)
 
