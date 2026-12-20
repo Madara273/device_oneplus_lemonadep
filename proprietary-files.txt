@@ -52,10 +52,10 @@ odm/lib/rfsa/adsp/libvdblurless_4.6.10L_skel.so
 odm/lib/rfsa/adsp/libvdblurless_skel.so
 odm/lib/rfsa/adsp/libvdsuperphoto_skel.so
 odm/lib/rfsa/adsp/libworker_pool.so
+odm/lib64/liblvimfs.so
+odm/lib64/liblvimfs_wrapper.so
 
 # Audio
-odm/lib/liblvimfs.so
-odm/lib/liblvimfs_wrapper.so
 
 # Audio firmware
 odm/firmware/tfa98xx.cnt
@@ -572,10 +572,6 @@ odm/etc/init/calibrationOutput_uw.rc
 odm/etc/init/calibrationOutput_uw_686.rc
 odm/etc/init/calibrationOutput_wt.rc
 odm/etc/vintf/manifest/manifest_oplus_cameraextension_aidl.xml
-odm/lib/libDeVIS.so
-odm/lib/libdehaze.so
-odm/lib/libfastov_dsp.so
-odm/lib/libnightvision.so;FIX_SONAME
 odm/lib64/camera/components/com.arcsoft.node.eisv2.so
 odm/lib64/camera/components/com.arcsoft.node.smooth_transition.so
 odm/lib64/camera/components/com.oplus.node.preview.so
@@ -718,7 +714,6 @@ odm/lib64/vendor.oplus.hardware.orms@1.0.so
 odm/lib64/vendor.oplus.hardware.osense.client@1.0.so
 odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
 vendor/etc/camera/M_FaceAttribute_RGB_age_gender_1.7.1.model.hardcode
-vendor/lib/libcamxexternalformatutils.so
 vendor/lib64/camera/components/com.qti.camx.chiiqutils.so
 vendor/lib64/camera/components/com.qti.eisv2.so
 vendor/lib64/camera/components/com.qti.eisv3.so

@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Use only the primary ARM64 architecture for this device.
+TARGET_BOARD_64_BIT_ONLY := true
+
 # Include the common OEM chipset BoardConfig.
 include device/oneplus/sm8350-common/BoardConfigCommon.mk
 
