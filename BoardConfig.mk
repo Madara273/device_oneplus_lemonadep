@@ -12,6 +12,14 @@ include device/oneplus/sm8350-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oneplus/lemonadep
 
+# Select Sakura Beyond with MATRIXX_LEMONADEP_KERNEL=7.3.
+ifeq ($(MATRIXX_LEMONADEP_KERNEL),7.3)
+TARGET_KERNEL_SOURCE := kernel/oneplus/sm8350-beyond
+TARGET_KERNEL_CONFIG := sakura-beyond_defconfig
+BOARD_CUSTOM_DTBIMG_MK := $(DEVICE_PATH)/sakura-beyond-images.mk
+BOARD_CUSTOM_DTBOIMG_MK := $(DEVICE_PATH)/sakura-beyond-images.mk
+endif
+
 # Display
 TARGET_SCREEN_DENSITY := 420
 

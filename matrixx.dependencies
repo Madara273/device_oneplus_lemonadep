@@ -8,6 +8,12 @@
     "target_path": "vendor/oneplus/lemonadep"
   },
   {
+    "repository": "Madara273/Sakura-Beyond-7.3.6",
+    "target_path": "kernel/oneplus/sm8350-beyond",
+    "remote": "private",
+    "revision": "sakura-beyond-7.3"
+  },
+  {
     "repository": "external_aircrack-ng",
     "target_path": "external/aircrack-ng",
     "remote": "matrixx",
