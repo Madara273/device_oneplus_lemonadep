@@ -79,6 +79,7 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     KeyHandlerResTarget \
     OPlusFrameworksResTarget \
+    OPlusLauncher3ResTarget \
     OPlusSettingsProviderResTarget \
     OPlusSettingsResTarget \
     OPlusSystemUIResTarget
