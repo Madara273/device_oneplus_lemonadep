@@ -88,6 +88,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor.lineage.powershare-service.oplus
 
+# Sakura Beyond
+# Android 16 has no kernel requirements for Linux 7.3 to check against.
+ifeq ($(MATRIXX_LEMONADEP_KERNEL),7.3)
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+endif
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
