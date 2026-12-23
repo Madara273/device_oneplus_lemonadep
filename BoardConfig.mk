@@ -12,6 +12,9 @@ include device/oneplus/sm8350-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oneplus/lemonadep
 
+# Show our own builder name in the kernel version.
+TARGET_KERNEL_ADDITIONAL_FLAGS += KBUILD_BUILD_USER=Madara KBUILD_BUILD_HOST=273
+
 # Select Sakura Beyond with MATRIXX_LEMONADEP_KERNEL=7.3.
 ifeq ($(MATRIXX_LEMONADEP_KERNEL),7.3)
 TARGET_KERNEL_SOURCE := kernel/oneplus/sm8350-beyond
