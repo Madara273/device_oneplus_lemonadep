@@ -117,3 +117,14 @@ prebuilt_firmware {
     ],
     relative_install_path: "rtw88",
 }
+
+prebuilt_firmware {
+    name: "lemonadep_bt_firmware_realtek",
+    licenses: ["lemonadep_realtek_firmware_license"],
+    soc_specific: true,
+    // USB dongles only, from linux-firmware 28fc6593 (2026-12-14). The shared
+    // linux_firmware_btusb-r8822cu module installs the RTL8822CU blobs and
+    // rtl8761bu_config.bin.
+    srcs: ["rtl_bt/*.bin"],
+    relative_install_path: "rtl_bt",
+}

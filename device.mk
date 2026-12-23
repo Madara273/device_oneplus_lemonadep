@@ -98,6 +98,12 @@ endif
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# USB Bluetooth firmware
+# Use the shared linux-firmware module for RTL8822CU.
+PRODUCT_PACKAGES += \
+    lemonadep_bt_firmware_realtek \
+    linux_firmware_btusb-r8822cu
+
 # USB Wi-Fi firmware
 # Use the shared linux-firmware modules for RT2800USB and RTL8822C.
 PRODUCT_PACKAGES += \
