@@ -10,6 +10,7 @@ PRODUCT_PACKAGES += \
     init.oplus.camera.rc \
     lemonadep_oplus_camera_provider_init \
     liboplus-uah-client \
+    OplusCameraUkrainianOverlay \
     OplusPermissions
 
 PRODUCT_DEXPREOPT_SPEED_APPS += OplusCamera
