@@ -92,6 +92,11 @@ PRODUCT_PACKAGES += \
 # Android 16 has no kernel requirements for Linux 7.4 to check against.
 ifeq ($(MATRIXX_LEMONADEP_KERNEL),7.4)
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
+# A 7.4-only build with an older BPF loader can opt into uname().
+ifeq ($(MATRIXX_LEMONADEP_BPF_USE_UNAME),true)
+PRODUCT_PRODUCT_PROPERTIES += ro.bpf.kver_override=
+endif
 endif
 
 # Soong namespaces
