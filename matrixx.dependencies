@@ -11,7 +11,7 @@
     "repository": "Madara273/Sakura-Beyond-7.4.0",
     "target_path": "kernel/oneplus/sm8350-beyond",
     "remote": "private",
-    "revision": "sakura-beyond-7.4.0"
+    "revision": "sakura-beyond-release"
   },
   {
     "repository": "external_aircrack-ng",
